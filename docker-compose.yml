@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: easy_dt_frontend
+    ports:
+      - "3000:80"       # Nginx serves React at port 80 inside container → maps to localhost:3000
+    restart: always
+
+  valhalla:
+    image: valhalla/valhalla:latest
+    container_name: valhalla_router
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./valhalla_data:/custom_files
+    environment:
+      - tile_urls=https://download.geofabrik.de/north-america/us/alaska-latest.osm.pbf
+    restart: always

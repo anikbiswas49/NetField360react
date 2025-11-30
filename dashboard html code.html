@@ -1,0 +1,491 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+<style>
+    .inner{
+        color:#ffffff;
+    }
+</style>
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="card-title"><b>Dashboard Filters</b></h5>
+            </div>
+            <div class="card-body" style="background:#e6e8eb59">
+                <form>
+                    <div class="row g-3">
+                        <div class="col-md-2">
+                            <label class="form-label">Project</label>
+                            <select class="form-control" id="Project">
+                                <option value="All">All</option>
+                                <option value="Test">Test</option>
+                                <option value="Test-2">Test-2</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label">Location</label>
+                            <select class="form-control" id="Location">
+                                <option value="All">All</option>
+                                <option value="Test">Test</option>
+                                <option value="Test-2">Test-2</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label">Grid</label>
+                            <select class="form-control" id="Grid">
+                                <option value="All">All</option>
+                                <option value="Test">Test</option>
+                                <option value="Test-2">Test-2</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label">Site</label>
+                            <select class="form-control" id="Site">
+                                <option value="All">All</option>
+                                <option value="Test">Test</option>
+                                <option value="Test-2">Test-2</option>
+                            </select>
+                        </div>
+                         <div class="col-md-2">
+                            <label class="form-label">Frame</label>
+                            <select class="form-control" id="Frame">
+                                <option value="All">All</option>
+                                <option value="Test">Test</option>
+                                <option value="Test-2">Test-2</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label">Status</label>
+                            <select class="form-control" id="Status">
+                                <option value="All">All</option>
+                                <option value="Test">Test</option>
+                                <option value="Test-2">Test-2</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row g-3" style="padding-top:15px">
+                        <div class="col-md-2">
+                            <label class="form-label">Population</label>
+                            <input type="text" class="form-control" />
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label">Speed</label>
+                            <input type="text" class="form-control" />
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label">Road Meters</label>
+                            <input type="text" class="form-control" />
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Date Range</label>
+                            <input type="text" class="form-control" name="daterange" value="2025-11-17 - 2025-11-18" />
+                        </div>
+                        <div class="col-md-2" style="padding-top:30px">                           
+                            <div class="btn-group">
+                                <button type="button" class="btn btn-primary" data-mdb-ripple-init><i class="fa fa-filter"></i> Apply</button>
+                                <button type="button" class="btn btn-warning" data-mdb-ripple-init><i class="fa fa-repeat"></i>Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#22C59E">
+    <div class="inner">
+        <h3>13690</h3>
+        <p>Total Grids</p>
+    </div>
+    <div class="icon">
+                <i class="fas fa-th-list"></i>
+    </div>
+    @* <a href="#" class="small-box-footer">
+        More info <i class="fas fa-arrow-circle-right"></i>
+    </a> *@
+</div>
+</div>
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#1E7BFF">
+    <div class="inner">
+        <h3>55</h3>
+        <p>Ready For Testing</p>
+    </div>
+    <div class="icon">
+        <i class="fas fa-check"></i>
+    </div>
+    @* <a href="#" class="small-box-footer">
+        More info <i class="fas fa-arrow-circle-right"></i>
+    </a> *@
+</div>
+</div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#1FA34A">
+            <div class="inner">
+                <h3>85</h3>
+                <p>Passed</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+           @*  <a href="#" class="small-box-footer">
+                More info <i class="fas fa-arrow-circle-right"></i>
+            </a> *@
+        </div>
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#8DD35F">
+            <div class="inner">
+                <h3>400</h3>
+                <p>Passed>15MPH</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-clock"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+                More info <i class="fas fa-arrow-circle-right"></i>
+            </a> *@
+        </div>
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#E04A4D">
+            <div class="inner">
+                <h3>30</h3>
+                <p>Failed</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-times"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+        More info <i class="fas fa-arrow-circle-right"></i>
+    </a> *@
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#C63A3A">
+            <div class="inner">
+                <h3>44</h3>
+                <p>OOKLA Issues</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-user-plus"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+        More info <i class="fas fa-arrow-circle-right"></i>
+    </a> *@
+        </div>
+    </div>
+
+
+</div>
+
+
+<div class="row">
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#41C8F2">
+            <div class="inner">
+                <h3>113</h3>
+                <p>Assigned</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-air-freshener"></i>
+            </div>
+            @*  <a href="#" class="small-box-footer">
+                More info <i class="fas fa-arrow-circle-right"></i>
+            </a> *@
+        </div>
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#FF7E4F">
+            <div class="inner">
+                <h3>70</h3>
+                <p>Repeat</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-user-plus"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+                More info <i class="fas fa-arrow-circle-right"></i>
+            </a> *@
+        </div>
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#737A89">
+            <div class="inner">
+                <h3>30</h3>
+                <p>Accepted</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-check-square"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+        More info <i class="fas fa-arrow-circle-right"></i>
+    </a> *@
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#F0C034">
+            <div class="inner">
+                <h3>5</h3>
+                <p>Not Ready</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-exclamation-circle"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+        More info <i class="fas fa-arrow-circle-right"></i>
+    </a> *@
+        </div>
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#7B848E">
+            <div class="inner">
+                <h3>13</h3>
+                <p>No-Access Roads</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-backward"></i>
+            </div>
+            @*  <a href="#" class="small-box-footer">
+                More info <i class="fas fa-arrow-circle-right"></i>
+            </a> *@
+        </div>
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="small-box" style="background:#3E4147">
+            <div class="inner">
+                <h3>12000</h3>
+                <p>Not Testing</p>
+            </div>
+            <div class="icon">
+                <i class="fas fa-universal-access"></i>
+            </div>
+            @* <a href="#" class="small-box-footer">
+                More info <i class="fas fa-arrow-circle-right"></i>
+            </a> *@
+        </div>
+    </div>
+
+</div>
+
+@* <div class="row">
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+            
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+            
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Ready For Testing</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+           
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-success">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Passed</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+          
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+     <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+            
+            <div class="info-box-content">
+                <span class="info-box-text">Passed < 15MPH</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+          
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+     <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+            
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+           
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+            
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+</div>
+
+
+<div class="row">
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+           
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+          
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+          
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+           
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+           
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+
+    <div class="col-md-2 col-sm-6 col-12">
+        <div class="info-box bg-info">
+
+            <div class="info-box-content">
+                <span class="info-box-text">Total Grids</span>
+                <span class="info-box-number">41,410</span>
+            </div>
+           
+            <!-- /.info-box-content -->
+        </div>
+        <!-- /.info-box -->
+    </div>
+</div> *@
+
+    <div class="card">
+        <div class="card-header">
+            <h5 class="card-title">Geographical View</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+            <div class="col-md-4">
+                <strong>Grid List</strong>
+                <ul class="nav flex-column">
+                    <li class="nav-item" style="border-bottom:0">
+                        <a href="#" class="nav-link" style="color:black">
+                            Platinum-1(G122232233) <span class="float-right badge badge-secondary">Accepted</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item" style="border-bottom:0">
+                        <a href="#" class="nav-link" style="color:black">
+                            Platinum-2(G122232233) <span class="float-right badge badge-secondary">Accepted</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" style="border-bottom:0">
+                        <a href="#" class="nav-link" style="color:black">
+                            Platinum-3(G122232233) <span class="float-right badge badge-secondary">Accepted</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            <div class="col-md-8">
+            <div class="mt-1" id="projectmap"></div>
+            </div>
+        </div>
+        </div>
+</div>
+
+
+@section Scripts {
+    <script>
+        // Your JavaScript code here
+        console.log("Hello from the script section!");
+        const map = L.map('projectmap').setView([51.505, -0.09], 5);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+
+    </script>
+}

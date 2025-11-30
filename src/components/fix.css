@@ -1,0 +1,17 @@
+.leaflet-container {
+  touch-action: none !important;
+}
+
+.leaflet-interactive,
+.leaflet-draw-guide-dash,
+.leaflet-draw-tooltip,
+.leaflet-draw {
+  pointer-events: auto !important;
+}
+
+.leaflet-pane,
+.leaflet-map-pane,
+.leaflet-overlay-pane,
+.leaflet-control {
+  pointer-events: auto !important;
+}
